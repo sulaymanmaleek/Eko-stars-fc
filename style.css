@@ -1,0 +1,253 @@
+:root {
+    --navy: #0b1f3a;
+    --lime: #b8f04a;
+    --sky: #e8f1fb;
+    --white: #ffffff;
+    --ink: #14213d;
+    --font: "Rubik", system-ui, sans-serif;
+    --radius: 14px;
+}
+
+* {
+    margin: 0;
+    color: inherit;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Google Sans Flex", sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* HEADER SECTION START */
+.site-header {
+    background-color: var(--ink);
+    color: var(--white);
+    font-size: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 150px;
+}
+
+.logo {
+    display: flex;
+}
+
+.nav-link {
+    display: flex;
+    gap: 1.23rem;
+}
+
+.green {
+    color: var(--lime)
+}
+
+/* HEADER SSECTION STOP */
+
+/* HOME SECTION START */
+
+.hero {
+    background-color: var(--ink);
+    color: var(--white);
+    /* padding: 100px 120px; */
+    font-family: var(--font);
+    padding: 100px 150px;
+}
+
+
+.hero-content h1 {
+    font-size: 4.5rem;
+}
+
+.hero-content p {
+    font-size: 20px;
+    color: var(--sky);
+    padding: 17px 0;
+}
+
+.btndiv {
+    padding-bottom: 40px;
+    padding-top: 40px;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-flex;
+    padding: 17px 28px;
+    border-radius: 50px;
+    margin-top: 20px;
+}
+
+.primary-btn {
+    background-color: var(--lime);
+    color: var(--ink);
+    font-weight: bold;
+}
+
+.secondary-btn {
+    border: 1px solid var(--lime);
+    font-weight: bold;
+}
+
+.stats-cotainer {
+    display: flex;
+    width: 600px;
+    gap: 1rem;
+    /* align-items: center; */
+}
+
+.stats-card {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 25px 15px;
+    border-radius: 15px;
+    flex: 1 1 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: bolder;
+}
+
+.stats-card h2 {
+    color: var(--sky);
+    margin: 0;
+    color: var(--lime);
+}
+
+.stats-card p {
+    font-size: 15px;
+    padding: 7px 0px;
+}
+
+/* HOME SECTION STOP  */
+
+/* TEAM SECTION START */
+
+.team-section {
+    background-color: var(--white);
+    padding: 20px 150px 70px 150px;
+    margin-top: 50px;
+}
+
+.team-section {
+    font-size: 15px;
+}
+
+.team-section h1 {
+    /* font-size: 37px; */
+    margin-bottom: 20px;
+    font-size: 2.4rem;
+    font-weight: 900;
+    font-family: var(--font);
+    /* padding: 20px; */
+}
+
+.team-container {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+}
+
+.team-card {
+    flex: 1 1 280px;
+    background-color: var(--white);
+    padding: 30px 20px 30px 30px;
+    border-radius: 17px;
+    border-top: 8px solid var(--lime);
+    box-shadow: 0 6px 18px rgba(11, 31, 58, .1);
+}
+
+
+.team-card h3 {
+    /* padding: 10px; */
+    margin: 10px 0;
+    font-weight: 900;
+}
+
+.team-card span {
+    font-size: 17px;
+    background-color: var(--ink);
+    padding: 5px 10px;
+    font-weight: 900;
+    border-radius: 50px;
+    color: var(--lime);
+
+}
+
+/* TEAM SECTION STOP */
+
+/* FIXTURES SECTION START */
+
+.fixture-section {
+    background-color: var(--sky);
+    padding: 50px 0px;
+}
+
+.fixture-card {
+    /* display: flex; */
+}
+
+.fixture-card h1 {
+    font-size: 25px;
+    padding: 0px 0px 10px;
+    font-weight: 900;
+}
+
+.fixture-card p {
+    /* padding: 10px 10px 10px; */
+    font-size: 15px;
+    padding: 10px 0px 10px;
+}
+
+.fixture-container {
+    margin: 20px 150px;
+    background-color: var(--lime);
+    border-radius: 10px;
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.fixture-button {
+    /* display: flex; */
+}
+
+.fixture-button button {
+    font-size: 15px;
+    padding: 20px 37px;
+    border-radius: 70px;
+    border-color: var(--ink);
+    background-color: var(--lime);
+
+}
+
+/* FIXTURES SECTION STOP */
+
+/* FOOTER SECTION START */
+
+.footer-section {
+    background-color: var(--navy);
+    color: var(--sky);
+    /* align-items: center; */
+}
+
+.footer-container {
+    padding: 30px 0px 30px;
+    display: flex;
+    justify-content: center;
+    font-size: 15px;
+}
+
+/* FOOTER SECTION STOP */
