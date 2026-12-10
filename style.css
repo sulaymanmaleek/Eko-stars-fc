@@ -251,3 +251,75 @@ a {
 }
 
 /* FOOTER SECTION STOP */
+
+
+
+
+/* FIXTURES SECTION START */
+/* margin-top: 120px; */
+
+.fixtures-section {
+    width: 100%;
+    padding: 100px 150px;
+}
+
+/* Heading */
+.fixtures-heading h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    font-weight: 900;
+}
+
+.fixtures-heading h2 {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+/* Table container */
+.ftable {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Table */
+.ftable table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+/* Table headings */
+.ftable th {
+    background-color: var(--navy);
+    color: white;
+    padding: 15px 14px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* Table data */
+.ftable td {
+    padding: 15px 14px;
+    font-size: 15px;
+    border-bottom: 1px solid var(--sky);
+}
+
+/* Alternate row colours */
+.ftable tbody tr:nth-child(even) {
+    background-color: var(--sky);
+}
+
+/* Winning result */
+.ftable .win {
+    color: #21823b;
+    font-weight: bold;
+}
+
+/* Losing result */
+.ftable .loss {
+    color: #bd2929;
+    font-weight: bold;
+}
+
+/* FIXTURES SECTION STOP *

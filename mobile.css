@@ -321,3 +321,21 @@ body {
     }
 
 }
+
+/* Recent and upcoming matches section start */
+@media (max-width: 600px) {
+    .fixtures-section {
+        margin-top: 50px;
+        padding: 20px 10px;
+    }
+
+    .fixtures-heading h2 {
+        font-size: 22px;
+    }
+
+    .ftable table {
+        min-width: 550px;
+    }
+}
+
+/* Recent and upcoming matches section stop */
