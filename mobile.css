@@ -336,6 +336,28 @@ body {
     .ftable table {
         min-width: 550px;
     }
+
+    @media (max-width: 768px) {
+
+        .join-header {
+            width: 90%;
+        }
+
+        .join-section h1 {
+            font-size: 36px;
+        }
+
+        .s-forms {
+            width: 100%;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .forms select {
+            width: 100%;
+        }
+
+    }
 }
 
 /* Recent and upcoming matches section stop */

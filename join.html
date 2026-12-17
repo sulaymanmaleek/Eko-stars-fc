@@ -8,8 +8,8 @@
     <link rel="stylesheet">
     <link rel="stylesheet" href="./style.css">
     <link rel="stylesheet" href="./mobile.css">
+    <title>Registration form</title>
 </head>
-
 
 <body>
     <!-- HEADER SECTION START -->
@@ -26,6 +26,103 @@
         </div>
     </header>
     <!-- HEADER SECTION STOP -->
+
+    <!-- JOIN SECTION START -->
+    <section class="join-header">
+
+        <div class="join-section">
+
+            <h1>Join the academy</h1>
+
+            <p>
+                Fill this in and a coach will call your parent or guardian.
+            </p>
+
+        </div>
+
+
+        <!-- REGISTRATION FORM START -->
+        <form class="form-section">
+
+            <!-- FIRST ROW -->
+            <div class="s-forms">
+
+                <div class="forms">
+                    <label for="name">Player's full name</label>
+                    <input type="text" id="name" name="name">
+                </div>
+
+                <div class="forms">
+                    <label for="age">Age</label>
+                    <input type="text" id="age" name="age">
+                </div>
+
+            </div>
+
+
+            <!-- SECOND ROW -->
+            <div class="s-forms">
+
+                <div class="forms">
+                    <label for="team">Team</label>
+
+                    <select id="team" name="team">
+                        <option value="u17">U17 Eko Elite</option>
+                        <option value="u15">U15 Eko Juniors</option>
+                        <option value="u13">U13 Rising Stars</option>
+                    </select>
+
+                </div>
+
+
+                <div class="forms">
+                    <label for="position">Favourite position</label>
+
+                    <select id="position" name="position">
+                        <option value="Goalkeeper">Goalkeeper</option>
+                        <option value="Defender">Defender</option>
+                        <option value="Midfielder">Midfielder</option>
+                        <option value="Striker">Striker</option>
+                    </select>
+                </div>
+
+            </div>
+
+
+            <!-- THIRD ROW -->
+            <div class="forms">
+
+                <label for="parent">Parent or guardian's phone</label>
+
+                <input type="text" id="parent" name="parent">
+
+            </div>
+
+        </form>
+
+        <div class="checkbox">
+            <input type="checkbox" id="parent-approval" name="parent-approval">
+
+            <label for="parent-approval">
+                My parent or guardian knows I'm applying.
+            </label>
+        </div>
+
+        <div class="btn">
+            <a href="Sendapplication">
+                Send application
+            </a>
+        </div>
+    </section>
+    <!-- REGISTRATION FORM STOP -->
+    <!-- FOOTER SECTION START  -->
+    <div class="footer-section">
+
+        <footer class="footer-container"> © 2026 Eko Stars FC Academy. Training in Lagos, Nigeria.</footer>
+
+    </div>
+
+    <!-- FOOTER SECTION STOP -->
 </body>
 
 </html>
