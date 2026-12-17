@@ -416,6 +416,29 @@ body {
         flex-wrap: wrap;
     }
 
+    .btn {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .btn a {
+        display: block;
+        width: 100%;
+        padding: 15px;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    .footer-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 25px 20px;
+        font-size: 13px;
+        text-align: center;
+        line-height: 1.6;
+    }
+
 
 }
 
